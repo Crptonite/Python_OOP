@@ -1,0 +1,21 @@
+job_id,technician_notes,parts_used,fix_label,issue_label,text
+J001,"Car won't start, battery completely dead.",BATTERY-12V;TERMINAL,Replace battery,Battery failure,"Car won't start, battery completely dead. 
+Parts: BATTERY-12V TERMINAL"
+J002,Brake pedal feels soft and fluid level is low.,BRAKE_PAD;BRAKE_FLUID,Top up brake fluid and bleed system,Brake fluid leak,"Brake pedal feels soft and fluid level is low. 
+Parts: BRAKE PAD BRAKE FLUID"
+J003,Strange grinding noise when braking from front wheels.,BRAKE_PAD;BRAKE_DISC,Replace brake pads and resurface discs,Worn brake pads,"Strange grinding noise when braking from front wheels. 
+Parts: BRAKE PAD BRAKE DISC"
+J004,"AC not cooling, compressor not engaging.",AC_COMPRESSOR;FUSE_AC,Replace compressor and fuse,AC compressor fault,"AC not cooling, compressor not engaging. 
+Parts: AC COMPRESSOR FUSE AC"
+J005,Engine overheating even after coolant refill.,RADIATOR;THERMOSTAT,Replace radiator and thermostat,Cooling system failure,"Engine overheating even after coolant refill. 
+Parts: RADIATOR THERMOSTAT"
+J006,"Headlights not working, bulbs recently replaced.",HEADLIGHT_FUSE;SWITCH,Check wiring and replace fuse,Electrical wiring fault,"Headlights not working, bulbs recently replaced. 
+Parts: HEADLIGHT FUSE SWITCH"
+J007,Steering pulling to the left side when driving.,TIE_ROD;ALIGNMENT_KIT,Perform wheel alignment and replace tie rod,Wheel alignment issue,"Steering pulling to the left side when driving. 
+Parts: TIE ROD ALIGNMENT KIT"
+J008,"Engine misfiring, poor acceleration and rough idle.",SPARK_PLUG;IGNITION_COIL,Replace spark plugs and ignition coil,Ignition system fault,"Engine misfiring, poor acceleration and rough idle. 
+Parts: SPARK PLUG IGNITION COIL"
+J009,Transmission slipping between gears.,TRANSMISSION_FLUID;FILTER,Change transmission fluid and filter,Low transmission fluid,"Transmission slipping between gears. 
+Parts: TRANSMISSION FLUID FILTER"
+J010,"Battery drains overnight, even when car is off.",ALTERNATOR;BATTERY_CABLE,Replace alternator and inspect battery cables,Alternator not charging,"Battery drains overnight, even when car is off. 
+Parts: ALTERNATOR BATTERY CABLE"

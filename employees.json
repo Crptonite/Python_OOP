@@ -1,0 +1,17 @@
+{
+    "1": {
+        "Employee_ID": 1,
+        "Name": "Alice",
+        "Salaries": {
+            "Jan": 3000,
+            "Feb": 3500
+        }
+    },
+    "2": {
+        "Employee_ID": 2,
+        "Name": "Bob",
+        "Salaries": {
+            "Jan": 4000
+        }
+    }
+}

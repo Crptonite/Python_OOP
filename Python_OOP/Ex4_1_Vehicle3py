@@ -1,0 +1,40 @@
+class Vehicle:
+  def __init__(self, brand, daily_rate):
+    self.brand = brand
+    self.__daily_rate = daily_rate
+  def get_daily_rate(self):
+    return self.__daily_rate 
+  def show_info(self):
+    print(f"Vehicle: {self.brand}, Daily Rate: ${self.__daily_rate:.2f}")
+  def calculate_rental(self, days):
+    return self.__daily_rate * days
+
+class Car(Vehicle):
+  def __init__(self, brand, daily_rate, luxury_rate):
+    super().__init__(brand, daily_rate)
+    self.__luxury_rate = luxury_rate  # ✅ store the value
+
+  def calculate_rental(self, days):
+    return super().calculate_rental(days) * self.__luxury_rate
+
+class Bus(Vehicle):
+  def __init__(self, daily_rate, num_of_passengers):
+    super().__init__("Mercedes", daily_rate)    
+    self.__num_of_passengers = num_of_passengers
+  def calculate_rental(self, days):
+    cost = super().calculate_rental(days)
+    if self.__num_of_passengers > 30:
+      cost *=0.9 #10% discount
+    return cost
+
+car1 = Car("BMW", 120, 1.5)
+car2 = Car("Toyota", 80, 1.2)
+
+bus1 = Bus(150, 25)
+bus2 = Bus(200, 40)
+
+print(car1.brand, car1.calculate_rental(3))  # BMW, 120 * 3 * 1.5 = 540
+print(car2.brand, car2.calculate_rental(5))  # Toyota, 80 * 5 * 1.2 = 480
+
+print(bus1.brand, bus1.calculate_rental(4))  # Mercedes, 150 * 4 = 600 (no discount)
+print(bus2.brand, bus2.calculate_rental(4))  # Mercedes, 200 * 4 * 0.9 = 720 (10% discount)

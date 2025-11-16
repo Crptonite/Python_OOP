@@ -1,0 +1,42 @@
+{
+    "1": {
+        "timestamp": "2025-11-16 11:12:14",
+        "account_number": "ACC12345",
+        "action": "DEPOSIT",
+        "amount": 200,
+        "balance_after": 700,
+        "status": "SUCCESS"
+    },
+    "2": {
+        "timestamp": "2025-11-16 11:12:14",
+        "account_number": "ACC12345",
+        "action": "WITHDRAW",
+        "amount": 100,
+        "balance_after": 600,
+        "status": "SUCCESS"
+    },
+    "3": {
+        "timestamp": "2025-11-16 11:12:14",
+        "account_number": "ACC12345",
+        "action": "WITHDRAW",
+        "amount": 999,
+        "balance_after": 600,
+        "status": "FAILED: Insufficient funds. Withdrawal denied."
+    },
+    "4": {
+        "timestamp": "2025-11-16 11:12:14",
+        "account_number": "ACC12345",
+        "action": "INTEREST",
+        "amount": 30.0,
+        "balance_after": 630.0,
+        "status": "SUCCESS"
+    },
+    "5": {
+        "timestamp": "2025-11-16 11:12:14",
+        "account_number": "ACC12345",
+        "action": "DEPOSIT",
+        "amount": -10,
+        "balance_after": 630.0,
+        "status": "FAILED: Deposit amount must be positive."
+    }
+}

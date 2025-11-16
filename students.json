@@ -1,0 +1,19 @@
+{
+    "101": {
+        "name": "Alice",
+        "student_id": 101,
+        "grades": {
+            "Math": 88,
+            "Science": 92
+        }
+    },
+    "102": {
+        "name": "Bob",
+        "student_id": 102,
+        "grades": {
+            "Math": 75,
+            "Science": 80,
+            "English": 90
+        }
+    }
+}
